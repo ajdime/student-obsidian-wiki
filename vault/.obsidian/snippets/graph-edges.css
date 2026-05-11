@@ -1,0 +1,25 @@
+/*
+  graph-edges.css
+  Sets the default edge (line) colour in the Obsidian graph view.
+
+  NOTE: Obsidian renders graph edges on a WebGL canvas. CSS can only set a
+  single global edge colour — individual edges cannot be coloured per tag or
+  category via CSS alone (that would require a plugin). This snippet
+  controls the one --graph-line variable Obsidian exposes.
+
+  To activate: Settings → Appearance → CSS snippets → graph-edges ✓
+  Reload the graph pane after enabling.
+*/
+
+.graph-view.color-line {
+  /* Soft neutral that reads well against all palette node colours.
+     Swap in any of the alternatives below by uncommenting. */
+  --graph-line: rgba(180, 176, 172, 0.55); /* gray, matches palette[9] */
+
+  /* Alternatives — comment the line above and uncomment one: */
+  /* --graph-line: rgba(78, 121, 167, 0.50);  */  /* blue  — palette[0] */
+  /* --graph-line: rgba(89, 161, 79, 0.50);   */  /* green — palette[4] */
+  /* --graph-line: rgba(237, 201, 72, 0.55);  */  /* yellow — palette[5] */
+  /* --graph-line: rgba(255, 255, 255, 0.18); */  /* near-invisible white for dark themes */
+  /* --graph-line: rgba(30, 30, 30, 0.25);    */  /* subtle dark for light themes */
+}

@@ -1,0 +1,20 @@
+{
+  "obsidian-tasks-plugin:edit-task": [
+    { "modifiers": ["Alt"], "key": "T" }
+  ],
+  "highlightr-plugin:Important": [
+    { "modifiers": ["Alt"], "key": "I" }
+  ],
+  "highlightr-plugin:Question": [
+    { "modifiers": ["Alt"], "key": "Q" }
+  ],
+  "highlightr-plugin:Key": [
+    { "modifiers": ["Alt"], "key": "K" }
+  ],
+  "highlightr-plugin:Action": [
+    { "modifiers": ["Alt"], "key": "A" }
+  ],
+  "highlightr-plugin:Note": [
+    { "modifiers": ["Alt"], "key": "N" }
+  ]
+}

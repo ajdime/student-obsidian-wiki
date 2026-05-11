@@ -1,0 +1,12 @@
+{
+  "baseFontSize": 16,
+  "enabledCssSnippets": [
+    "tag-colors",
+    "graphview-image"
+  ],
+  "cssTheme": "Minimal",
+  "accentColor": "#e4ddf3",
+  "baseFontSizeAction": true,
+  "showViewHeader": true,
+  "showRibbon": true
+}

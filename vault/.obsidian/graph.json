@@ -1,0 +1,93 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": true,
+  "showAttachments": true,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "tag:#law",
+      "color": {
+        "a": 1,
+        "rgb": 5142951
+      }
+    },
+    {
+      "query": "tag:#concept",
+      "color": {
+        "a": 1,
+        "rgb": 15896107
+      }
+    },
+    {
+      "query": "tag:#politics",
+      "color": {
+        "a": 1,
+        "rgb": 14767961
+      }
+    },
+    {
+      "query": "tag:#education",
+      "color": {
+        "a": 1,
+        "rgb": 7780786
+      }
+    },
+    {
+      "query": "tag:#entity",
+      "color": {
+        "a": 1,
+        "rgb": 5873999
+      }
+    },
+    {
+      "query": "tag:#personal",
+      "color": {
+        "a": 1,
+        "rgb": 15583048
+      }
+    },
+    {
+      "query": "tag:#evidence",
+      "color": {
+        "a": 1,
+        "rgb": 11565217
+      }
+    },
+    {
+      "query": "tag:#technology",
+      "color": {
+        "a": 1,
+        "rgb": 16751527
+      }
+    },
+    {
+      "query": "tag:#career",
+      "color": {
+        "a": 1,
+        "rgb": 10253663
+      }
+    },
+    {
+      "query": "tag:#journal",
+      "color": {
+        "a": 1,
+        "rgb": 12234924
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 0.776302083333333,
+  "lineSizeMultiplier": 0.7125,
+  "collapse-forces": false,
+  "centerStrength": 0.5390625,
+  "repelStrength": 9.21875,
+  "linkStrength": 0.591145833333333,
+  "linkDistance": 266,
+  "scale": 0.13873223932665488,
+  "close": true
+}

@@ -1,0 +1,16 @@
+{
+  "pinned": [
+    "obsidian-tasks-plugin:toggle-done",
+    "obsidian-tasks-plugin:edit-task",
+    "editor:insert-footnote",
+    "editor:toggle-highlight",
+    "calendar:show-calendar-view",
+    "properties:open-local",
+    "properties:open",
+    "workspace:export-pdf",
+    "obsidian-pandoc:pandoc-export-pdf",
+    "obsidian-pandoc:pandoc-export-docx",
+    "obsidian-pandoc:pandoc-export-latex",
+    "obsidian-pandoc:pandoc-export-pptx"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "strictLineBreaks": false,
+  "showFrontmatter": false,
+  "defaultViewMode": "preview",
+  "livePreview": false,
+  "promptDelete": false,
+  "showLineNumber": false,
+  "propertiesInDocument": "visible",
+  "showInlineTitle": false
+}

@@ -1,0 +1,71 @@
+/* Tag Colors — generated from _meta/taxonomy.md */
+
+/* law — purple */
+.tag[href="#law"],
+.cm-tag-law {
+  --tag-color: #7c3aed;
+  --tag-background: rgba(124, 58, 237, 0.12);
+  background-color: var(--tag-background) !important;
+  color: var(--tag-color) !important;
+  border-color: var(--tag-color) !important;
+}
+
+/* politics — navy */
+.tag[href="#politics"],
+.cm-tag-politics {
+  --tag-color: #1d4ed8;
+  --tag-background: rgba(29, 78, 216, 0.12);
+  background-color: var(--tag-background) !important;
+  color: var(--tag-color) !important;
+  border-color: var(--tag-color) !important;
+}
+
+/* career — green */
+.tag[href="#career"],
+.cm-tag-career {
+  --tag-color: #16a34a;
+  --tag-background: rgba(22, 163, 74, 0.12);
+  background-color: var(--tag-background) !important;
+  color: var(--tag-color) !important;
+  border-color: var(--tag-color) !important;
+}
+
+/* personal — orange */
+.tag[href="#personal"],
+.cm-tag-personal {
+  --tag-color: #ea580c;
+  --tag-background: rgba(234, 88, 12, 0.12);
+  background-color: var(--tag-background) !important;
+  color: var(--tag-color) !important;
+  border-color: var(--tag-color) !important;
+}
+
+/* technology — teal */
+.tag[href="#technology"],
+.cm-tag-technology {
+  --tag-color: #0d9488;
+  --tag-background: rgba(13, 148, 136, 0.12);
+  background-color: var(--tag-background) !important;
+  color: var(--tag-color) !important;
+  border-color: var(--tag-color) !important;
+}
+
+/* education — amber */
+.tag[href="#education"],
+.cm-tag-education {
+  --tag-color: #d97706;
+  --tag-background: rgba(217, 119, 6, 0.12);
+  background-color: var(--tag-background) !important;
+  color: var(--tag-color) !important;
+  border-color: var(--tag-color) !important;
+}
+
+/* health — rose */
+.tag[href="#health"],
+.cm-tag-health {
+  --tag-color: #e11d48;
+  --tag-background: rgba(225, 29, 72, 0.12);
+  background-color: var(--tag-background) !important;
+  color: var(--tag-color) !important;
+  border-color: var(--tag-color) !important;
+}

@@ -1,0 +1,14 @@
+{
+  "anuppuccin-theme-settings@@anuppuccin-theme-dark": "ctp-mocha",
+  "anuppuccin-theme-settings@@anuppuccin-theme-accents": "ctp-accent-lavender",
+  "anuppuccin-theme-settings@@anp-kanban-hide-card-menus": false,
+  "minimal-cards-style@@cards-padding": "5px",
+  "minimal-advanced@@cursor": "default",
+  "minimal-style@@workspace-background-translucent@@dark": "#FFFFFF",
+  "minimal-style@@workspace-background-translucent@@light": "#FFFFFF",
+  "graph-background-image@@graph-bg-position": "bottom",
+  "graph-background-image@@graph-bg-size": "cover",
+  "graph-background-image@@graph-bg-opacity": 0.75,
+  "graph-background-image@@graph-bg-brightness": 1,
+  "graph-background-image@@graph-bg-blur": 0
+}
